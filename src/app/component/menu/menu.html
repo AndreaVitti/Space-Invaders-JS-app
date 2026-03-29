@@ -1,0 +1,14 @@
+<div class="fullComponent">
+    @if(menuType){
+    <span>Space Invaders</span>
+    <button (click)="onStart()">Start</button>
+    } @else {
+    @if(gameOver){
+    <span>You win</span>
+    } @else {
+    <span>You lose</span>
+    }
+    <span class="score">Your score: {{score.toFixed(0)}}</span>
+    <button (click)="onRetry()">{{gameOver ? 'Play again' : 'Retry'}}</button>
+    }
+</div>

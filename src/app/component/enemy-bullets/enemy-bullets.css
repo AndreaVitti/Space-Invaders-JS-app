@@ -1,0 +1,7 @@
+.bullet {
+    background-color: #5900ff;
+    border-right: 2px #ff00dd solid;
+    border-left: 2px #ff00dd solid;
+    height: 100%;
+    width: 100%;
+}

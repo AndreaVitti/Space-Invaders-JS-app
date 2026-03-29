@@ -1,0 +1,6 @@
+services:
+  space_invaders:
+    build: .
+    container_name: Space_Invaders
+    ports:
+      - 4204:80

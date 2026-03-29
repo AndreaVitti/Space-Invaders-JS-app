@@ -1,0 +1,29 @@
+<div class="fullComponent">
+    <div class="spaceInvadersCont" #spaceInvadersCont>
+        <div class="aliensCont" #aliensCont>
+            @for (alien of aliens(); track $index; let y = $index) {
+            <app-alien [src]="gifUrl + y" #aliens></app-alien>
+            }
+        </div>
+        <div class="bottomRow" #bottomRow>
+            <div class="spaceshipCont">
+                @if(spaceshipAlive()){
+                <img src="/images/spaceship.png" class="spaceship" #spaceship>
+                } @else {
+                <img src="/images/big_explosion.gif" class="spaceship" #spaceship>
+                }
+            </div>
+        </div>
+        @for (bullet of bullets(); track $index; let i = $index) {
+        <app-bullets [hidden]="!isFired().includes(i)" #bullets></app-bullets>
+        }
+        @for (enemyBullet of enemyBullets(); track $index; let z = $index) {
+        <app-enemy-bullets [hidden]="!hasEnemyFired().includes(z)" #enemyBullets></app-enemy-bullets>
+        }
+        <div class="score">Score: {{score}} x {{scoreMulti.toFixed(2)}}</div>
+    </div>
+    @if(showMenu){
+    <app-menu (start)="startGame()" (retry)="retryGame()" [menuType]="menuType" [gameOver]="gameOver"
+        [score]="totalScore"></app-menu>
+    }
+</div>

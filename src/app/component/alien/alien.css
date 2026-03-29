@@ -1,0 +1,17 @@
+.alien {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+}
+
+.alien svg {
+    height: calc(100% - 3px);
+    width: calc(100% - 3px);
+}
+
+.alien img {
+    height: calc(100% - 3px);
+    width: calc(100% - 3px);
+}

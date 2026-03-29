@@ -1,0 +1,38 @@
+.fullComponent {
+    color: #fdb312;
+    font-family: "Sixtyfour", monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #00000096;
+    width: 100%;
+    height: 100%;
+    gap: 10%;
+}
+
+.fullComponent span {
+    text-align: center;
+    text-shadow: #f01c00bf 5px 5px 0px;
+}
+
+.fullComponent span:not(.score) {
+    font-size: 7rem;
+
+}
+
+.score {
+    font-size: 3rem;
+}
+
+.fullComponent button {
+    color: #ffffff;
+    font-size: 3.5rem;
+    text-shadow: #575353bf 5px 5px 0px;
+    font-family: "Sixtyfour", monospace;
+    background-color: #fdb312;
+    border: 5px #a50000 solid;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px 0px #171818;
+    padding: 1rem;
+}
