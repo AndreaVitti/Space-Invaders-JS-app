@@ -21,9 +21,12 @@ This will build the container for the application the just paste this url in you
 
 ## How to play
 To play simply click the play button and try to get the highest score.  
-To move the space ship press the **A** and **D**, to fire press the **W** key (there can only be 10 projectiles maximum on the screen, they will be reset if a they destroy a alien or they touch the back of the screen).  
+  
+To move the space ship press the `A` and `D`, to fire press the `W` key (there can only be 10 projectiles maximum on the screen, they will be reset if a they destroy a alien or they touch the back of the screen).  
+  
 The score is based on the number of destoyed alien and a timer, the game will end when an enemy reaches the spaceship, an enemy projectile hits it or all enemies are eliminated.
 
 ![Missing-image](screenshots/Space_Invaders_sceenshot.png)
 ## Technologies used
-To create this project it has been used the Angular framework and to deploy it Docker.
+**Frontend**: Angular, CSS  
+**Deployment**: Docker
