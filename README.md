@@ -27,6 +27,6 @@ To move the space ship press the `A` and `D`, to fire press the `W` key (there c
 The score is based on the number of destoyed alien and a timer, the game will end when an enemy reaches the spaceship, an enemy projectile hits it or all enemies are eliminated.
 
 ![Missing-image](screenshots/Space_Invaders_sceenshot.png)
-## Technologies used
+## Technologies stack
 **Frontend**: Angular, CSS  
 **Deployment**: Docker
